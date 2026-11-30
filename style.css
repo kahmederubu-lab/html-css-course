@@ -1,0 +1,53 @@
+css/* This is the whole page */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+/* The top part */
+header {
+  background-color: #0d1117;
+  color: white;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+header a {
+  background-color: #2ea44f;
+  color: white;
+  padding: 10px 20px;
+  text-decoration: none;
+  border-radius: 5px;
+  display: inline-block;
+  margin-top: 10px;
+}
+
+/* The middle boxes */
+main {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 0 20px;
+}
+
+section {
+  background-color: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 10px;
+}
+
+h2 {
+  color: #0d1117;
+  border-bottom: 2px solid #2ea44f;
+  padding-bottom: 5px;
+}
+
+/* The bottom */
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #666;
+}
