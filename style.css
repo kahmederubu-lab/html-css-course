@@ -50,3 +50,35 @@ footer {
   padding: 20px;
   color: #666;
 }
+.skills-box {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background-color: #0d1117;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 20px;
+}
+
+.projects-box {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.project-card {
+  background-color: #f4f4f4;
+  padding: 15px;
+  border-radius: 10px;
+  flex: 1;
+  min-width: 200px;
+}
+
+.project-card a {
+  color: #2ea44f;
+  font-weight: bold;
+  text-decoration: none;
+}
